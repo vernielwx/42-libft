@@ -6,7 +6,7 @@
 
 ## About the Project
 
-`libft` is the first project in the 42 core curriculum. It involves building a C library that re-implements a selection of standard C library (`libc`) functions and adds further utilities. The goal is to strengthen understanding of C, including pointers, memory management and edge cases, while laying a foundation for later projects.
+`libft` is the first project in the 42 core curriculum. It involves building a reusable C library that re-implements a selection of standard C library (`libc`) functions and adds further utilities. The goal is to strengthen theunderstanding of C behaviour including pointers, memory management and edge cases, while building a foundation for later projects.
 
 The project was written in accordance with the Norm, 42's coding standard.
 
@@ -28,8 +28,8 @@ The project was written in accordance with the Norm, 42's coding standard.
 
 ## Resources
 
-- [C Standard Library reference](https://www.tutorialspoint.com/c_standard_library/index.htm)
 - Unix manual pages for `libc` function specifications
+- [C Standard Library reference](https://www.tutorialspoint.com/c_standard_library/index.htm)
 - [Understanding and Implementing a Linked List in C and Java (video)](https://www.youtube.com/watch?v=VOpjAHCee7c)
 - [Make a README](https://www.makeareadme.com/)
 
